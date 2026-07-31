@@ -17,10 +17,10 @@ Hi, I'm **Prashanth A**, Tech Intern at Henkel DX passionate about **Artificial 
 ## 🛠 Skills
 
 - **Programming languages:** Python, SQL,C++,Javascript
-- **Databases:**PostgresSQL
+- **Databases:** PostgresSQL
 - **Data Visualization/Business Intelligence:** Excel, Power BI, Matplotlib, Seaborn
 - **Data Analysis/Machine Learning/Deep Learning:** Scikit-Learn, PyTorch, NumPy, Pandas, NLTK
-- **Generative AI & LLMs:**Prompt Engineering, RAG Pipelines, Agentic AI, Tool Use / Function Calling
+- **Generative AI & LLMs:** Prompt Engineering, RAG Pipelines, Agentic AI, Tool Use / Function Calling
 - **Frameworks and Libraries:** LangChain, FastAPI ,Pydantic,APIs
 - **Developer Tools:** Git/GitHub, Jupyter Notebook, Cursor, Claude Code, Codex, ChatGPT 
 
