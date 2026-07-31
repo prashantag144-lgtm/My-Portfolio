@@ -4,7 +4,7 @@
 
 ## 🚀 About Me
 
-I am  **Prashanth A** , I am an Electronics and Communication Engineering student with a strong interest in software development, data analytics, and artificial intelligence. I enjoy solving problems using programming and analytical thinking. My experience includes working with C++, Python, data analysis tools, and building practical projects that combine software with real-world applications.I am particularly interested in data analytics and data science, where I can use data to discover insights and support better decision-making. Along with my academic background in electronics, I continuously work on improving my skills in programming, data analysis, and web technologies.I like building meaningful projects, learning new technologies, and applying my knowledge to create solutions that solve real-world problems. I am currently focused on strengthening my skills in data analytics, machine learning, and software development while preparing for opportunities in the tech industry.
+Hi, I'm **Prashanth A**, Tech Intern at Henkel DX passionate about **Artificial Intelligence, Data Analytics, Data Science, and Software Development**. I completed an **AI Engineering Internship at Innomatics Research Labs**, where I built AI-powered applications using **Python, LangChain, LLMs, FastAPI, and RAG** concepts. Currently, I'm a **Tech Intern at Henkel DX**, gaining experience in enterprise technologies and data-driven solutions. I enjoy building intelligent applications, solving real-world problems with data, and continuously learning emerging AI technologies. My technical skills include **Python, C++, SQL, Machine Learning, Data Analytics, Pandas, NumPy, Scikit-learn, FastAPI, Git, and Generative AI**. I'm currently focused on advancing my expertise in **AI Engineering, Machine Learning, LLMs, and Data Analytics** while preparing for opportunities in AI, Data Science, and Software Engineering.
 
 
 ## 🔭 My Interests
@@ -20,6 +20,9 @@ I am  **Prashanth A** , I am an Electronics and Communication Engineering studen
 - **Databases:**PostgresSQL
 - **Data Visualization/Business Intelligence:** Excel, Power BI, Matplotlib, Seaborn
 - **Data Analysis/Machine Learning/Deep Learning:** Scikit-Learn, PyTorch, NumPy, Pandas, NLTK
+- **Generative AI & LLMs:**Prompt Engineering, RAG Pipelines, Agentic AI, Tool Use / Function Calling
+- **Frameworks and Libraries:** LangChain, FastAPI ,Pydantic,APIs
+- **Developer Tools:** Git/GitHub, Jupyter Notebook, Cursor, Claude Code, Codex, ChatGPT 
 
 
 ## 📫 How to Reach Me
